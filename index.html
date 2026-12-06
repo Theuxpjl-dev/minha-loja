@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loja do seu zé - O rei da bebidas</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="icon/jpeg" href="logotipo.png" />
+  </head>
+  <body>
+    <header class="topo">
+      <img id="icon" src="logotipo.png" alt="logo da loja do seu zé" />
+      <h1>Loja do seu Zé</h1>
+      <p>Bebidas de qualidade!</p>
+      <p class="carrinho">
+        🛒itens no carrinho:<span id="contador-carrinho"> 0 </span>itens
+      </p>
+    </header>
+
+    <main class="container">
+      <h2>Estoque disponível</h2>
+
+      <section class="vitrine">
+        <article class="card">
+          <img
+            src="https://cdn.awsli.com.br/2500x2500/91/91186/produto/44987775/beefeater-anhlmdo7xq.jpg"
+            alt="Gin Beefeater"
+          />
+
+          <div class="card-info">
+            <span class="raridade comum">normal</span>
+            <h3>Gin Beefeater</h3>
+            <p>gin de qualidade, ideal pra festas e comemorações.</p>
+            <p class="preco">R$ 39,90</p>
+            <a href="produto.html?id=0" class="botao botao-secundario">
+              Ver detalhe
+            </a>
+            <button class="botao" onclick="adicionarAoCarrinho('gin')">
+              Adicionar ao carrinho
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzXShF-cQJLM7PG49WcysMhXggvj6vxeJVFzARu_eTuQ&s"
+            alt="brahma"
+          />
+
+          <div class="card-info">
+            <span class="raridade raro">raro</span>
+            <h3>Brahma (Fardo)</h3>
+            <p>brahma, a melhor cerveja do Brasil.</p>
+            <p class="preco">R$ 59,99</p>
+            <a href="produto.html?id=1" class="botao botao-secundario">
+              Ver detalhe
+            </a>
+            <button class="botao" onclick="adicionarAoCarrinho('brahma')">
+              Adicionar ao carrinho
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS1T4SjKiHXA95m-ySvXwigrOJG7HGWbPMEr79i2hbkA&s=10"
+            alt="vinho"
+          />
+
+          <div class="card-info">
+            <span class="raridade epico">épico</span>
+            <h3>Vinho</h3>
+            <p>vinho saboroso, perfeito para ocasiões especiais.</p>
+            <p class="preco">R$ 79,69</p>
+            <a href="produto.html?id=2" class="botao botao-secundario">
+              Ver detalhe
+            </a>
+            <button class="botao" onclick="adicionarAoCarrinho('vinho')">
+              Adicionar ao carrinho
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSO0KnPfxRfQ4Wge4RNjJU7t2c1E-JVpRz99UkC8TV9A&s"
+            alt="whisky"
+          />
+
+          <div class="card-info">
+            <span class="raridade lendario">lendário</span>
+            <h3>Whisky</h3>
+            <p>whisky jack daniels sabor maçã, o melhor da categoria.</p>
+            <p class="preco">R$ 160,00</p>
+            <a href="produto.html?id=3" class="botao botao-secundario">
+              Ver detalhe
+            </a>
+            <button class="botao" onclick="adicionarAoCarrinho('whisky')">
+              Adicionar ao carrinho
+            </button>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="rodape">
+      <p>loja do seu zé - o rei da bebidas</p>
+      <p>© 2026 loja do seu zé. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
