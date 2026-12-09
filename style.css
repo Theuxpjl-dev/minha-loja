@@ -50,11 +50,87 @@ body {
     padding-left: 10px;
 }
 
+.abas-loja {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.aba-loja {
+    background-color: #2e2e42;
+    color: #b8b8cc;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: bold;
+}
+
+.aba-loja.ativa {
+    background-color: #9d4edd;
+    color: #ffffff;
+}
+
 .vitrine {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
     justify-content: center;
+}
+
+.painel-carrinho {
+    background-color: #1c1c28;
+    border: 1px solid #2e2e42;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.item-carrinho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid #3a3a4a;
+}
+
+.item-carrinho h3 {
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.item-carrinho p,
+.carrinho-vazio {
+    color: #a8a8bd;
+}
+
+.controle-quantidade {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.botao-quantidade {
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #601894;
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.subtotal,
+.total-carrinho {
+    color: #ffd166;
+}
+
+.total-carrinho {
+    margin-top: 20px;
+    text-align: right;
+    font-size: 20px;
 }
 
 .card {
